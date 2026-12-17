@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**deathangeIs/deathangeIs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://komarev.com/ghpvc/?username=angeIattack&label=himes&color=959d74&style=flat" alt="angeIattack" />
+</p>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+${\color{#726675} rmking \space again \space wip. }$
+
+<table>
+<tr>
+<td align="center" width="400">  <a href="https://github.com/whatsahearrt">
+<img src="https://github.com/user-attachments/assets/03406d96-6664-4dd7-83bd-b9777202f9ca" width="400" height="399" alt="image-removebg-preview (1)" />
+</tr>
+<tr>
+<td align="center">${\color{#959d74} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
+</tr>
+</table>
+
+
+${ \space }$
