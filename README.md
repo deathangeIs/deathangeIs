@@ -12,7 +12,7 @@ ${\color{#726675} rmking \space again \space wip. }$
 <img src="https://github.com/user-attachments/assets/3c0db05d-7699-45b1-8bfe-346822050e44" />
 </tr>
 <tr>
-<td align="center">${\color{#959d74} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
+<td align="center">${\color{#959d74} 𝖒𝖆𝖎𝖓 }$</td>
 </tr>
 </table>
 
