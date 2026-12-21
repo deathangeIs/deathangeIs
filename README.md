@@ -9,12 +9,11 @@ ${\color{#726675} rmking \space again \space wip. }$
 <table>
 <tr>
 <td align="center" width="400">  <a href="https://github.com/whatsahearrt">
-<img src="https://github.com/user-attachments/assets/03406d96-6664-4dd7-83bd-b9777202f9ca" width="400" height="399" alt="image-removebg-preview (1)" />
+<img src="https://github.com/user-attachments/assets/3c0db05d-7699-45b1-8bfe-346822050e44" />
 </tr>
 <tr>
 <td align="center">${\color{#959d74} ۶ৎ \space 𝖒𝖆𝖎𝖓 \space ۶ৎ}$</td>
 </tr>
 </table>
-
 
 ${ \space }$
